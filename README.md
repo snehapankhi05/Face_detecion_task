@@ -2,6 +2,10 @@
 
 An interactive **Streamlit** application and open-set benchmark comparing three face recognition pipelines across **6 real-world scenarios** (normal, lighting, crowded multi-face, angles/poses, partial occlusion, and low quality/blur), supporting both **uploaded videos** and a **live webcam feed** on CPU.
 
+## Demo
+
+https://github.com/user-attachments/assets/af2f2a2f-1cd1-4f25-bfeb-7517979a8c1d
+
 ## Models Compared
 
 | Pipeline | Role | Embedding | Optimal Strategy & Thresh | Single-Face Bal. Acc | `03_crowded` (55 faces) | Latency (Colab) |
@@ -29,6 +33,7 @@ face_reco/
 ├── README.md
 ├── .venv/                     # Local virtual environment (ignored by Git)
 ├── notebook/                  # Benchmark notebooks & evaluation notes
+│   └── face_detecion_task.ipynb
 ├── models/                    # Local ONNX weights (ignored by Git)
 │   ├── adaface_ir_101.onnx
 │   ├── face_detection_yunet_2023mar.onnx
