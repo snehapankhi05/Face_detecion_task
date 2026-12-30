@@ -1,0 +1,22 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model weights (exceeds GitHub 100 MB limit)
+models/*.onnx
+*.onnx
+*.pth
+
+# Local custom embeddings & temporary media
+results/gallery_custom.npz
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS / IDE files
+.vscode/
+.DS_Store
+Thumbs.db
